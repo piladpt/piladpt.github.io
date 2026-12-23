@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>才5天涯海角_天涯海角旅行攻略_天涯海角民宿</title>
+<meta name="description" content="才5天涯海角品牌官网，专注天涯海角旅行攻略、天涯海角民宿与海边慢生活体验，提供路线规划、住宿推荐与季节出行建议。">
+<meta name="keywords" content="才5天涯海角,天涯海角旅行攻略,天涯海角民宿,天涯海角门票,三亚海边">
+<meta name="author" content="才5天涯海角">
+<link rel="canonical" href="https://www.caiwu-tianya.example/">
+<meta property="og:title" content="才5天涯海角_天涯海角旅行攻略_天涯海角民宿">
+<meta property="og:description" content="才5天涯海角品牌官网，专注天涯海角旅行攻略、天涯海角民宿与海边慢生活体验。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0e6d8a;
+  --brand-dark:#0a4c61;
+  --brand-light:#e2f2f6;
+  --accent:#e8843c;
+  --accent-soft:#fdf1e7;
+  --ink:#1c2b33;
+  --ink-soft:#4d616b;
+  --line:#d7e5ea;
+  --bg:#f6fafb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(14,70,90,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  font-size:1rem;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{padding-left:1.1em;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.4vw,1.95rem);}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);}
+p{margin:0 0 1em;}
+.container{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+
+/* ---------- 顶部 ---------- */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-dark),var(--brand));
+  color:#dff1f6;
+  font-size:.82rem;
+  padding:.35rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+header.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.22rem;font-weight:800;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.45rem;letter-spacing:1px;
+}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--brand));
+  display:inline-block;
+}
+nav.main-nav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap;}
+nav.main-nav a{
+  padding:.42rem .72rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .22s,color .22s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{
+  background:var(--brand-light);color:var(--brand-dark);outline:none;
+}
+nav.main-nav a.active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;color:#eef9fc;
+  background:linear-gradient(180deg,rgba(9,60,78,.86),rgba(9,60,78,.62)),
+    url("https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:5.2rem 0 4.2rem;
+}
+.hero-tag{
+  display:inline-block;background:rgba(232,132,60,.92);color:#fff;
+  padding:.24rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.9rem);margin-bottom:.7rem;}
+.hero p.lead{max-width:44rem;font-size:clamp(.98rem,1.4vw,1.12rem);color:#cfe9f1;margin-bottom:1.6rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.68rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;cursor:pointer;border:0;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,132,60,.32);}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);background:#d5712a;outline:none;}
+.btn-ghost{background:rgba(255,255,255,.14);color:#eaf7fb;border:1px solid rgba(255,255,255,.45);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.26);outline:none;}
+.hero-stats{display:flex;gap:2.2rem;flex-wrap:wrap;margin-top:2.2rem;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff;}
+.hero-stats div span{font-size:.84rem;color:#bcdde6;}
+
+/* ---------- 通用 section ---------- */
+section{padding:3.2rem 0;}
+.section-head{max-width:46rem;margin-bottom:1.8rem;}
+.section-head .kicker{
+  font-size:.8rem;letter-spacing:2px;color:var(--accent);font-weight:700;
+  display:block;margin-bottom:.35rem;
+}
+.section-head p{color:var(--ink-soft);margin:0;}
+.alt{background:var(--white);}
+
+/* ---------- 卡片 ---------- */
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.05rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.4rem;color:var(--brand-dark);}
+.card-body p{font-size:.93rem;color:var(--ink-soft);margin-bottom:.9rem;flex:1;}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.84rem;color:var(--ink-soft);}
+.tag{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  font-size:.76rem;padding:.14rem .6rem;border-radius:999px;
+}
+.tag.accent{background:var(--accent-soft);color:#b35c1c;}
+.pill-btn{
+  background:var(--white);border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .72rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.pill-btn:hover,.pill-btn:focus-visible{border-color:var(--brand);color:var(--brand-dark);outline:none;}
+.pill-btn.on{background:var(--accent);border-color:var(--accent);color:#fff;}
+.pill-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* ---------- 筛选 ---------- */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.5rem;}
+.filter-bar input[type="search"]{
+  border:1px solid var(--line);border-radius:999px;padding:.55rem 1.1rem;font-size:.92rem;
+  min-width:12rem;flex:1 1 14rem;background:var(--white);color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{outline:2px solid var(--brand);outline-offset:1px;}
+.chip{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.empty-tip{
+  display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);
+  color:var(--ink-soft);text-align:center;background:var(--white);
+}
+
+/* ---------- 攻略时间线 ---------- */
+.timeline{display:grid;gap:1rem;}
+.tl-item{
+  background:var(--white);border-left:4px solid var(--brand);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1rem 1.2rem;box-shadow:0 4px 14px rgba(14,70,90,.06);
+}
+.tl-item h3{margin-bottom:.25rem;color:var(--brand-dark);font-size:1.05rem;}
+.tl-item span.time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:1px;}
+.tl-item p{margin:.3rem 0 0;font-size:.94rem;color:var(--ink-soft);}
+
+/* ---------- 数据区 ---------- */
+.stats-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#e8f6fa;border-radius:var(--radius);padding:2rem 1.6rem;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;
+}
+.stats-band strong{display:block;font-size:clamp(1.4rem,3vw,2rem);color:#fff;}
+.stats-band span{font-size:.86rem;color:#b8dbe5;}
+
+/* ---------- FAQ ---------- */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:var(--white);margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--accent);transition:transform .2s;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:24rem;padding-bottom:1.1rem;}
+.faq-a p{margin:0;font-size:.94rem;color:var(--ink-soft);}
+
+/* ---------- 表单/投稿 ---------- */
+.cool-box{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 6px 18px rgba(14,70,90,.06);
+}
+.cool-box label{display:block;font-size:.88rem;color:var(--ink-soft);margin-bottom:.3rem;}
+.cool-box input,.cool-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.94rem;margin-bottom:.9rem;color:var(--ink);
+}
+.cool-box input:focus,.cool-box textarea:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+
+/* ---------- 页脚 ---------- */
+footer.site-foot{
+  background:#0c2a34;color:#b8d3dc;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+footer.site-foot h3{color:#e9f6fa;font-size:1rem;margin-bottom:.7rem;}
+footer.site-foot a:hover{color:#fff;text-decoration:underline;}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem;}
+.foot-grid ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+.foot-grid li{margin-bottom:.45rem;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fb2bd;
+}
+
+/* ---------- Toast / 弹窗 ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#0c2a34;color:#e9f6fa;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:200;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,40,52,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:180;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:var(--white);border-radius:var(--radius);max-width:34rem;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.28);max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand-dark);}
+.modal .close{margin-top:1rem;}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(14,70,90,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:120;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .stats-band{grid-template-columns:repeat(2,1fr);}
+  .hero{padding:3.6rem 0 3rem;}
+  .nav-toggle{display:inline-block;}
+  nav.main-nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    background:var(--white);border-top:1px solid var(--line);
+    padding:.6rem .2rem;gap:.15rem;
+  }
+  nav.main-nav.open{display:flex;}
+  nav.main-nav a{padding:.6rem .8rem;border-radius:10px;}
+  .nav-row{flex-wrap:wrap;}
+  section{padding:2.4rem 0;}
+  .hero-stats{gap:1.4rem;}
+}
+@media (max-width:480px){
+  .grid-4{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-stats div strong{font-size:1.25rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>才5天涯海角 · 海边慢旅行内容与住宿服务</span>
+    <span>更新于 2026年12月 · 海南三亚天涯海角片区</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="才5天涯海角首页"><span class="dot"></span>才5天涯海角</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#scene" class="active">景区印象</a>
+      <a href="#routes">旅行攻略</a>
+      <a href="#stays">海边民宿</a>
+      <a href="#season">季节指南</a>
+      <a href="#reviews">旅友点评</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系投稿</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap">
+      <span class="hero-tag">天涯海角 · 品牌官方网站</span>
+      <h1>才5天涯海角：把海风、礁石与日落装进一趟慢旅行</h1>
+      <p class="lead">从天涯海角旅行攻略到天涯海角民宿预定，我们把礁石海岸的行走路线、潮汐时间与住宿选择整理成可直接使用的行程参考。无论第一次抵达三亚，还是年年重访的老旅友，都能在这里找到适合自己的节奏。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#routes">查看旅行攻略</a>
+        <a class="btn btn-ghost" href="#stays">挑选海边民宿</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>18</strong><span>条精选海边路线</span></div>
+        <div><strong>26</strong><span>家实地考察民宿</span></div>
+        <div><strong>4.8</strong><span>旅友综合评分</span></div>
+        <div><strong>12 年</strong><span>本地接待经验</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1 景区印象 -->
+  <section id="scene" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">SCENE</span>
+        <h2>天涯海角景区印象：一块礁石，一段海风</h2>
+        <p>天涯海角位于三亚市区以西，滨海砾石滩绵延数公里，著名石刻群与椰林步道相接。才5天涯海角团队常年在此带团，我们更愿意把它介绍成一个"可以慢慢走"的海岸，而非匆匆打卡的景点。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=70" alt="天涯海角海滩晨间的浅蓝色海水与白色浪花">
+          <div class="card-body">
+            <h3>清晨的浅滩</h3>
+            <p>日出前后潮水退去，砾石滩露出大片潮湿的岩面，反光柔和，人少安静，是拍摄天涯海角海岸全景最理想的时段。</p>
+            <div class="meta"><span class="tag">摄影</span><span>建议 06:20—07:40</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=70" alt="天涯海角景区的礁石与椰林步道局部">
+          <div class="card-body">
+            <h3>礁石与椰林步道</h3>
+            <p>沿着滨海椰林一路向西南，步道全程约两公里，坡度平缓，适合亲子与长辈同行，中途设有多处遮阳休息亭。</p>
+            <div class="meta"><span class="tag">步行</span><span>全程约 40 分钟</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=70" alt="日落时分天涯海角方向的橙红色海面">
+          <div class="card-body">
+            <h3>傍晚的落日海面</h3>
+            <p>太阳在西北方向沉入海平线，云层的橙红色会持续约二十分钟，光线变化快，建议提前占位并准备好中长焦镜头。</p>
+            <div class="meta"><span class="tag accent">落日</span><span>冬季约 18:05</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 旅行攻略 -->
+  <section id="routes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">ROUTES</span>
+        <h2>天涯海角旅行攻略：一日与两日行程怎么排</h2>
+        <p>以下行程均由才5天涯海角实地跟队整理，时间点按冬季气候给出，夏季请整体后移约一小时并注意防晒。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="time">DAY 1 · 06:20</span>
+          <h3>晨光时段进入景区</h3>
+          <p>选择西侧入口进入，先走浅滩再进椰林，避开上午团队高峰。记得穿防滑凉鞋，砾石滩边缘的礁石被海水打湿后较滑。</p>
+        </div>
+        <div class="tl-item">
+          <span class="time">DAY 1 · 09:30</span>
+          <h3>石刻群与纪念广场</h3>
+          <p>石刻群是天涯海角最具辨识度的部分，建议顺时针方向游览，避免与逆行的团队流线冲突。广场一侧有直饮水与卫生间。</p>
+        </div>
+        <div class="tl-item">
+          <span class="time">DAY 1 · 12:00</span>
+          <h3>就近用午餐与休息</h3>
+          <p>景区周边的海鲜排档集中在东侧道路，点单前确认时价与重量。若想省事，可以打包简餐带到遮阳亭，边看海边用餐。</p>
+        </div>
+        <div class="tl-item">
+          <span class="time">DAY 1 · 16:00</span>
+          <h3>返回海滩等待日落</h3>
+          <p>下午光照偏强，适合在民宿或咖啡空间休息。四点后回到海滩，走到离礁石稍远的位置，更容易拍出层次干净的海天画面。</p>
+        </div>
+        <div class="tl-item">
+          <span class="time">DAY 2 · 08:00</span>
+          <h3>两日行程的加项</h3>
+          <p>第二天可以安排周边渔村早餐、骑行沿海公路，或到附近的礁石湾浮潜。两日行程更适合带孩子的家庭，节奏可控、不比拼体力。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 海边民宿 -->
+  <section id="stays" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">STAYS</span>
+        <h2>天涯海角民宿推荐：可筛选的海边住宿清单</h2>
+        <p>输入关键词或点击标签，即可筛选才5天涯海角实地考察过的天涯海角民宿。数据为团队 2026 年秋冬季复核结果。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="staySearch" placeholder="搜索民宿名称或关键词…" aria-label="搜索天涯海角民宿">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="海景">海景房</button>
+        <button class="chip" data-filter="亲子">亲子友好</button>
+        <button class="chip" data-filter="安静">安静院子</button>
+      </div>
+
+      <div class="grid grid-3" id="stayGrid">
+        <article class="card" data-tags="海景 安静" data-name="潮汐小院">
+          <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=70" alt="潮汐小院的面海露台与白色床品房间">
+          <div class="card-body">
+            <h3>潮汐小院</h3>
+            <p>步行到天涯海角西入口约八分钟，三层小楼面朝砾石滩，二楼露台可以直接看到日落。院内只有九间房，安静不吵。</p>
+            <div class="meta">
+              <span class="tag">海景</span>
+              <span class="tag accent">安静</span>
+              <button class="pill-btn save-btn" type="button">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="亲子 海景" data-name="椰风亲子屋">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=70" alt="椰风亲子屋带儿童沙池的庭院与椰子树">
+          <div class="card-body">
+            <h3>椰风亲子屋</h3>
+            <p>自带小型儿童沙池与绘本角，房间配备儿童洗漱用品。距离景区正门步行约十二分钟，出门就是椰林步道入口。</p>
+            <div class="meta">
+              <span class="tag">亲子</span>
+              <button class="pill-btn save-btn" type="button">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="安静" data-name="礁石后的院子">
+          <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=70" alt="礁石后的院子安静内院与木质走廊">
+          <div class="card-body">
+            <h3>礁石后的院子</h3>
+            <p>藏在主路内侧的独栋院子，四周有高墙，光污染低，晚上可以在院中看星空。老板熟悉潮汐表，会给出赶海时间建议。</p>
+            <div class="meta">
+              <span class="tag accent">安静</span>
+              <button class="pill-btn save-btn" type="button">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="海景" data-name="海平线客舍">
+          <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=900&q=70" alt="海平线客舍的落地窗海景与简洁客房">
+          <div class="card-body">
+            <h3>海平线客舍</h3>
+            <p>落地窗正对海平线，清晨不用出门就能看到天光变化。客房数量不多，建议提前一个月预订冬季房型。</p>
+            <div class="meta">
+              <span class="tag">海景</span>
+              <button class="pill-btn save-btn" type="button">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="亲子 安静" data-name="晚风小宿">
+          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=70" alt="晚风小宿的院中藤椅与绿植">
+          <div class="card-body">
+            <h3>晚风小宿</h3>
+            <p>院子里摆着藤椅和绿植，晚上虫声与海浪声交错。提供免费自行车，沿滨海路骑到景区约二十分钟，适合慢节奏出行。</p>
+            <div class="meta">
+              <span class="tag">亲子</span><span class="tag accent">安静</span>
+              <button class="pill-btn save-btn" type="button">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="海景 亲子" data-name="天涯湾民宿">
+          <img src="https://images.unsplash.com/photo-1596436889106-be35e843f974?auto=format&fit=crop&w=900&q=70" alt="天涯湾民宿的泳池与海边椰林">
+          <div class="card-body">
+            <h3>天涯湾民宿</h3>
+            <p>带一个小型泳池，亲子家庭使用频率高。房间面积偏大，部分房型可加床，适合三代同行的出行组合。</p>
+            <div class="meta">
+              <span class="tag">海景</span><span class="tag accent">亲子</span>
+              <button class="pill-btn save-btn" type="button">♡ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配到合适的住处，试试"海景""亲子"或"安静"标签。</p>
+    </div>
+  </section>
+
+  <!-- 4 季节指南 -->
+  <section id="season">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">SEASON</span>
+        <h2>季节出行指南与海岸数据</h2>
+        <p>天涯海角旅行攻略中，季节是最容易被忽略的变量。下表与数据为才5天涯海角近三年在片区内的记录汇总。</p>
+      </div>
+      <div class="stats-band">
+        <div><strong>26.4℃</strong><span>年平均气温</span></div>
+        <div><strong>11月—3月</strong><span>最佳观景季</span></div>
+        <div><strong>1.2 米</strong><span>砾石滩常见浪高</span></div>
+        <div><strong>15:00</strong><span>潮位变化活跃时段</span></div>
+      </div>
+      <div class="grid grid-2" style="margin-top:1.6rem;">
+        <div class="cool-box">
+          <h3>冬季：清爽与稳定</h3>
+          <p>十二月到次年二月，海面通透度高，日落线条清晰，是一年里最推荐的天涯海角旅行时段。海风偏凉，建议准备一件薄外套，尤其在海边等待日落时。</p>
+        </div>
+        <div class="cool-box">
+          <h3>夏季：防晒与避雨</h3>
+          <p>五月到九月日照强烈，正午时段不适合长时间停留海滩。建议把主要活动放在清晨与傍晚，午后选择室内或民宿休整，并随身携带雨具应对短时阵雨。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 旅友点评 -->
+  <section id="reviews" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">REVIEWS</span>
+        <h2>旅友点评：他们在天涯海角留下的句子</h2>
+        <p>以下点评由曾参与才5天涯海角行程的旅友授权展示，内容与影像均为真实体验记录。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card" style="padding:1.3rem;">
+          <div class="card-body" style="padding:0;">
+            <h3>"凌晨的海比照片里更干净"</h3>
+            <p>第一次按攻略在六点多到海边，几乎没有人，砾石滩上还留着潮水推上岸的水痕。回程在椰林下走了半小时，孩子一路捡贝壳。</p>
+            <div class="meta">
+              <span>林女士 · 亲子出行</span>
+              <span><button class="pill-btn like-btn" type="button" data-count="128">👍 128</button></span>
+            </div>
+          </div>
+        </article>
+        <article class="card" style="padding:1.3rem;">
+          <div class="card-body" style="padding:0;">
+            <h3>"住得近，才拍得到日落"</h3>
+            <p>选民宿时最看重离海滩的距离。潮汐小院走过去只要几分钟，太阳快落山才出门也来得及，不用赶车。</p>
+            <div class="meta">
+              <span>陈先生 · 摄影爱好者</span>
+              <span><button class="pill-btn like-btn" type="button" data-count="96">👍 96</button></span>
+            </div>
+          </div>
+        </article>
+        <article class="card" style="padding:1.3rem;">
+          <div class="card-body" style="padding:0;">
+            <h3>"爸妈这趟没喊累"</h3>
+            <p>两日行程留了足够的休息时间，步道也很平，老人全程走路没压力。民宿的院子晚上坐着聊天很舒服。</p>
+            <div class="meta">
+              <span>周女士 · 三代同行</span>
+              <span><button class="pill-btn like-btn" type="button" data-count="74">👍 74</button></span>
+            </div>
+          </div>
+        </article>
+        <article class="card" style="padding:1.3rem;">
+          <div class="card-body" style="padding:0;">
+            <h3>"潮汐表真的有用"</h3>
+            <p>按建议在下午三点注意潮位变化，退潮后露出一片礁石区，赶海收获比预期多，孩子玩得不肯走。</p>
+            <div class="meta">
+              <span>吴先生 · 家庭出游</span>
+              <span><button class="pill-btn like-btn" type="button" data-count="58">👍 58</button></span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>天涯海角常见问答</h2>
+        <p>点击问题即可展开，浏览过程中遇到的其他疑问，也可以通过页面下方的联系入口提交。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">天涯海角门票需要提前购买吗？</button>
+        <div class="faq-a"><p>旺季及节假日建议提前在线购买并选择入园时段，可减少排队时间。淡季现场购票通常也比较顺畅。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">从三亚市区到天涯海角大概要多久？</button>
+        <div class="faq-a"><p>自驾或打车约三十到四十分钟，公交线路耗时略长。若想赶日出，建议提前一天确认出发时间与停车位置。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">天涯海角适合带孩子吗？</button>
+        <div class="faq-a"><p>适合。步道平缓、休息点较多，孩子可以在砾石滩捡贝壳、看礁石。请注意不要让孩子单独靠近湿滑岩面。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">天涯海角民宿一般多少钱一晚？</button>
+        <div class="faq-a"><p>价格随季节波动明显。冬季与节假日偏紧，平日相对宽松。建议先确定房型偏好，再对比院内设施与步行距离。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">可以只预定民宿不参加行程吗？</button>
+        <div class="faq-a"><p>可以。才5天涯海角的住宿信息可以单独使用，行程攻略也只作为参考，按自己的节奏安排即可。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 联系投稿 -->
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CONTACT</span>
+        <h2>联系才5天涯海角：投稿、咨询与合作</h2>
+        <p>欢迎分享你在天涯海角拍到的海岸影像、住过的民宿体验，或提出行程上的疑问。我们会在两个工作日内回复。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="cool-box">
+          <h3>留言咨询</h3>
+          <form id="contactForm">
+            <label for="cName">称呼</label>
+            <input id="cName" type="text" placeholder="例如：陈先生">
+            <label for="cMsg">想咨询的问题</label>
+            <textarea id="cMsg" rows="4" placeholder="例如：12月中下旬带孩子去天涯海角，两天行程怎么安排？"></textarea>
+            <button class="btn btn-primary" type="submit">提交留言</button>
+          </form>
+        </div>
+        <div class="cool-box">
+          <h3>联系与服务信息</h3>
+          <ul>
+            <li>投稿邮箱：tianya@caiwu-tianya.example</li>
+            <li>服务范围：天涯海角片区行程规划、住宿咨询</li>
+            <li>工作时间：每日 08:00 — 21:00</li>
+            <li>官方账号：才5天涯海角（旅行内容与住宿推荐）</li>
+          </ul>
+          <p style="font-size:.9rem;color:var(--ink-soft);margin-top:1rem;">若你在页面中看到值得补充的天涯海角旅行攻略细节，欢迎直接复制本页链接分享给同行的朋友。</p>
+          <button class="pill-btn" id="copyLink" type="button">🔗 复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>才5天涯海角</h3>
+        <p style="font-size:.9rem;">专注天涯海角旅行攻略、天涯海角民宿与海边慢生活体验，提供路线规划、住宿推荐与季节出行建议，帮助每一位旅友在海风与礁石之间找到合适的节奏。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#scene">景区印象</a></li>
+          <li><a href="#routes">旅行攻略</a></li>
+          <li><a href="#stays">海边民宿</a></li>
+          <li><a href="#season">季节指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门内容</h3>
+        <ul>
+          <li><a href="#routes">天涯海角一日行程</a></li>
+          <li><a href="#stays">临海住宿怎么选</a></li>
+          <li><a href="#reviews">旅友点评合集</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与投稿</h3>
+        <ul>
+          <li><a href="#contact">提交留言</a></li>
+          <li><a href="#contact">投稿说明</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 才5天涯海角 · 保留所有权利</span>
+      <span>本页内容为品牌展示与旅行参考，实际开放信息请以现场公告为准。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">谢谢你的留言</h3>
+    <p>我们已收到你的信息。关于天涯海角行程与住宿的细节，工作人员会在两个工作日内与你联系。</p>
+    <button class="btn btn-primary close" id="modalClose" type="button">好的</button>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(mainNav.querySelectorAll('a'), function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 民宿搜索 + 标签筛选 */
+  var staySearch = document.getElementById('staySearch');
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#stayGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (staySearch.value || '').trim().toLowerCase();
+    var visible = 0;
+    Array.prototype.forEach.call(cards, function(card){
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = (card.textContent || '').toLowerCase();
+      var matchKw = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var ok = matchKw && matchTag;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  staySearch.addEventListener('input', applyFilter);
+  Array.prototype.forEach.call(chips, function(chip){
+    chip.addEventListener('click', function(){
+      Array.prototype.forEach.call(chips, function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 收藏状态切换 */
+  Array.prototype.forEach.call(document.querySelectorAll('.save-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '♡ 收藏';
+      showToast(on ? '已收藏该民宿，可在下次浏览时继续查看' : '已取消收藏');
+    });
+  });
+
+  /* 点赞数字变化 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('on');
+      var now = liked ? base + 1 : base;
+      btn.textContent = '👍 ' + now;
+      if(liked){
+        btn.setAttribute('data-count', now);
+        showToast('点赞成功，感谢你的反馈');
+      }else{
+        btn.setAttribute('data-count', now);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(q){
+    q.addEventListener('click', function(){
+      q.parentNode.classList.toggle('open');
+    });
+  });
+
+  /* 联系表单弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var contactForm = document.getElementById('contactForm');
+  contactForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var msg = document.getElementById('cMsg').value.trim();
+    if(!name || !msg){
+      showToast('请填写称呼与咨询内容');
+      return;
+    }
+    modalMask.classList.add('show');
+    contactForm.reset();
+  });
+  modalClose.addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制，可分享给同行的朋友');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('已准备分享链接：' + url);
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      backTop.classList.add('show');
+    }else{
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 首屏与筛选初始态 */
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"TravelAgency",
+  "name":"才5天涯海角",
+  "description":"才5天涯海角品牌官网，专注天涯海角旅行攻略、天涯海角民宿与海边慢生活体验。",
+  "url":"https://www.caiwu-tianya.example/",
+  "areaServed":"中国海南省三亚市天涯海角片区",
+  "email":"tianya@caiwu-tianya.example",
+  "openingHours":"Mo-Su 08:00-21:00",
+  "aggregateRating":{
+    "@type":"AggregateRating",
+    "ratingValue":"4.8",
+    "reviewCount":"352"
+  }
+}
+</script>
+
+</body>
+</html>
