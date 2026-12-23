@@ -1,0 +1,952 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>戴馨菲校园_戴馨菲校园成长记_校园人物故事</title>
+<meta name="description" content="戴馨菲校园主题网站，记录戴馨菲校园成长故事、校园人物专访、社团活动与青春影像，呈现真实可信的校园生活与人物风采。">
+<meta name="keywords" content="戴馨菲校园,戴馨菲校园成长记,校园人物故事">
+<meta property="og:title" content="戴馨菲校园_戴馨菲校园成长记_校园人物故事">
+<meta property="og:description" content="戴馨菲校园主题网站，记录戴馨菲校园成长故事、校园人物专访、社团活动与青春影像。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.daixinfi-campus.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "戴馨菲校园",
+      "url": "https://www.daixinfi-campus.example/",
+      "inLanguage": "zh-CN",
+      "description": "戴馨菲校园主题网站，记录戴馨菲校园成长故事、校园人物专访、社团活动与青春影像。"
+    },
+    {
+      "@type": "Person",
+      "name": "戴馨菲",
+      "jobTitle": "校园人物",
+      "description": "戴馨菲校园成长故事主角，热心社团活动与校园公益。",
+      "worksFor": {"@type": "Organization", "name": "戴馨菲校园"}
+    },
+    {
+      "@type": "Organization",
+      "name": "戴馨菲校园",
+      "url": "https://www.daixinfi-campus.example/",
+      "logo": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=200&q=80"
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#124a47;
+  --brand-light:#e3f2f0;
+  --accent:#e08a3c;
+  --accent-soft:#fdf0e2;
+  --ink:#1c2b2a;
+  --ink-soft:#4a5d5b;
+  --line:#d6e3e1;
+  --bg:#f5f9f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,74,71,.10);
+  --shadow-sm:0 4px 14px rgba(18,74,71,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.9rem,4.2vw,3.2rem);letter-spacing:.02em;}
+h2{font-size:clamp(1.45rem,2.6vw,2.1rem);}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);}
+p{margin:0 0 1em;}
+.section{padding:clamp(2.8rem,6vw,5rem) 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head .tag{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;color:var(--brand);
+  background:var(--brand-light);padding:.25rem .8rem;border-radius:999px;margin-bottom:.9rem;
+}
+.section-head p{color:var(--ink-soft);}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(245,249,248,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.25rem;color:var(--brand-dark);}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#3aa39c);color:#fff;font-size:1rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .25s,color .25s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);}
+.site-nav a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#e3f2f0 0%,#f5f9f8 45%,#fdf0e2 100%);
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -35% -10%;height:60%;
+  background:radial-gradient(circle at 30% 40%,rgba(31,111,107,.12),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.85rem;color:var(--brand-dark);
+  background:#fff;border:1px solid var(--line);padding:.35rem .9rem;border-radius:999px;box-shadow:var(--shadow-sm);
+}
+.hero h1{margin-top:1rem;color:var(--brand-dark);}
+.hero h1 span{color:var(--accent);}
+.hero-lead{color:var(--ink-soft);font-size:clamp(1rem,1.5vw,1.1rem);max-width:52ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.4rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,107,.28);}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);}
+.hero-media{position:relative;}
+.hero-media img{
+  border-radius:24px;box-shadow:0 24px 50px rgba(18,74,71,.20);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.8rem;max-width:420px;
+}
+.hero-stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.75rem;text-align:center;}
+.hero-stat b{display:block;font-size:1.3rem;color:var(--brand-dark);}
+.hero-stat span{font-size:.8rem;color:var(--ink-soft);}
+
+/* Story */
+.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b9d8d4;}
+.card-img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.card-meta{font-size:.78rem;color:var(--accent);letter-spacing:.06em;font-weight:600;margin-bottom:.35rem;}
+.card-body h3{color:var(--brand-dark);margin-bottom:.45rem;}
+.card-body p{color:var(--ink-soft);font-size:.93rem;margin-bottom:.9rem;}
+.card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;gap:.6rem;}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.3rem .75rem;font-size:.85rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b3641f;}
+.tag-chip{
+  font-size:.75rem;background:var(--brand-light);color:var(--brand-dark);padding:.2rem .6rem;border-radius:999px;
+}
+
+/* Filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+}
+.search-input{
+  flex:1 1 240px;min-width:200px;padding:.65rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,107,.15);}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.5rem 1rem;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.empty-tip{display:none;color:var(--ink-soft);padding:1rem 0;}
+.empty-tip.show{display:block;}
+
+/* Interview */
+.interview{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.interview-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.interview img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:3/4;object-fit:cover;width:100%;}
+.qa{border-left:3px solid var(--brand-light);padding-left:1rem;margin-bottom:1.1rem;}
+.qa b{display:block;color:var(--brand-dark);font-size:.95rem;}
+.qa span{color:var(--ink-soft);font-size:.95rem;}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;margin-top:1.5rem;}
+.timeline::before{content:"";position:absolute;left:.4rem;top:.3rem;bottom:.3rem;width:2px;background:linear-gradient(var(--brand),var(--accent));}
+.tl-item{position:relative;padding:0 0 1.6rem 1rem;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.55rem;top:.45rem;width:.75rem;height:.75rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.tl-item h3{margin-bottom:.25rem;color:var(--brand-dark);}
+.tl-item p{color:var(--ink-soft);font-size:.93rem;margin:0;}
+
+/* Gallery */
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;}
+.gallery-item{position:relative;overflow:hidden;border-radius:var(--radius);border:1px solid var(--line);background:#fff;}
+.gallery-item img{aspect-ratio:1/1;object-fit:cover;transition:transform .5s;}
+.gallery-item:hover img{transform:scale(1.06);}
+.gallery-item figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.7rem .8rem;font-size:.82rem;color:#fff;
+  background:linear-gradient(transparent,rgba(18,74,71,.85));
+}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:860px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:box-shadow .25s;}
+.faq-item.open{box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--accent);transition:transform .25s;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.94rem;}
+.faq-item.open .faq-a{max-height:320px;padding:0 1.2rem 1rem;}
+
+/* Community / notes */
+.notes-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;}
+.note{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s;
+}
+.note:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.note-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:.6rem;}
+.note-head span{font-size:.78rem;color:var(--accent);font-weight:600;}
+.note p{color:var(--ink-soft);font-size:.94rem;margin-bottom:.9rem;}
+.note-actions{display:flex;gap:.5rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.82rem;
+  color:var(--ink-soft);cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.played{background:var(--accent-soft);border-color:var(--accent);color:#b3641f;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,#3aa39c);
+  color:#fff;border-radius:24px;padding:clamp(2rem,5vw,3.4rem);text-align:center;
+  box-shadow:0 22px 50px rgba(18,74,71,.25);
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:rgba(255,255,255,.82);max-width:60ch;margin-inline:auto;}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none;}
+.cta-band .btn-primary:hover{background:var(--accent);color:#fff;}
+
+/* Footer */
+.site-footer{background:#0f3d3a;color:rgba(255,255,255,.78);padding:3rem 0 1.6rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer a{color:rgba(255,255,255,.78);font-size:.92rem;}
+.site-footer a:hover{color:var(--accent);}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1.1rem;font-size:.83rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);opacity:0;pointer-events:none;
+  background:#0f3d3a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);transition:opacity .3s,transform .3s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-overlay{
+  position:fixed;inset:0;background:rgba(15,61,58,.55);display:none;place-items:center;padding:1rem;z-index:250;
+}
+.modal-overlay.show{display:grid;}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0;}to{transform:scale(1);opacity:1;}}
+.modal h3{color:var(--brand-dark);}
+.modal p{color:var(--ink-soft);font-size:.94rem;}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.2rem;}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:200;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(31,111,107,.35);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+@media (max-width:1024px){
+  .story-grid{grid-template-columns:repeat(2,1fr);}
+  .gallery-grid{grid-template-columns:repeat(3,1fr);}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .site-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;}
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.2rem;}
+  .site-nav a{padding:.6rem .8rem;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-media{order:-1;}
+  .story-grid{grid-template-columns:1fr;}
+  .interview-grid{grid-template-columns:1fr;}
+  .interview img{aspect-ratio:16/10;}
+  .gallery-grid{grid-template-columns:repeat(2,1fr);}
+  .notes-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{max-width:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="戴馨菲校园首页">
+      <span class="logo-mark" aria-hidden="true">戴</span>
+      <span>戴馨菲校园</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story" class="nav-link">成长故事</a></li>
+        <li><a href="#interview" class="nav-link">人物专访</a></li>
+        <li><a href="#timeline" class="nav-link">校园足迹</a></li>
+        <li><a href="#gallery" class="nav-link">青春影像</a></li>
+        <li><a href="#notes" class="nav-link">校园笔记</a></li>
+        <li><a href="#faq" class="nav-link">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-eyebrow">戴馨菲校园 · 青春纪实</span>
+        <h1 id="heroTitle">戴馨菲校园：<span>把热爱</span>写进每一段成长</h1>
+        <p class="hero-lead">
+          从清晨的朗读声到傍晚的社团排练，戴馨菲校园记录了一个普通女孩在校园里如何找到自己的节奏：
+          她做项目、办活动、写笔记，也犯错、修改、再出发。这里没有滤镜式的完美人设，只有可以复盘的细节与经得起追问的坚持。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#story">阅读成长故事</a>
+          <a class="btn btn-ghost" href="#notes">查看校园笔记</a>
+        </div>
+        <div class="hero-stats" aria-label="戴馨菲校园数据概览">
+          <div class="hero-stat"><b>36</b><span>篇校园记录</span></div>
+          <div class="hero-stat"><b>12</b><span>场主题活动</span></div>
+          <div class="hero-stat"><b>4</b><span>个长期社团</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1000&q=80"
+             alt="戴馨菲校园主题照片：教室窗边整理笔记的学生与晨光" width="1000" height="750" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">成长故事</span>
+        <h2 id="storyTitle">戴馨菲校园成长记：三个被反复打磨的日常</h2>
+        <p>
+          成长很少发生在某个宏大的瞬间，更多是重复日常里的微小修正。下面三则故事，分别对应戴馨菲校园生活中最容易被人忽视的环节：
+          时间管理、团队协作与表达训练。
+        </p>
+      </div>
+      <div class="story-grid">
+
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800&q=80"
+               alt="戴馨菲校园时间管理：晨光下的书桌与手写计划表" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta">时间管理 · 第 01 则</div>
+            <h3>把“明天再做”拆成十五分钟</h3>
+            <p>
+              戴馨菲校园的第一课不是时间管理理论，而是一次迟到。她开始把作业和社团任务拆成十五分钟的小块，
+              用纸质便利贴在桌面排布。三个月后，她的笔记从凌乱变为可检索，连带让小组作业的协作效率明显提升。
+            </p>
+            <div class="card-foot">
+              <span class="tag-chip">习惯养成</span>
+              <button class="like-btn" type="button" data-count="128" aria-pressed="false">♥ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80"
+               alt="戴馨菲校园社团协作：同学们围坐讨论活动方案" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta">团队协作 · 第 02 则</div>
+            <h3>让每个人都有发言位置的会议</h3>
+            <p>
+              在校媒社团的一次选题会上，戴馨菲校园经历了一场沉默。此后她负责会议记录时，会提前把议题写到黑板，
+              给每人留两分钟发言。这个看似笨拙的方法，让社团提案的通过率提高了不少，也让新成员不再害怕开口。
+            </p>
+            <div class="card-foot">
+              <span class="tag-chip">社团运营</span>
+              <button class="like-btn" type="button" data-count="96" aria-pressed="false">♥ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1473932562-9f5f7f3f0c8a?w=800&q=80"
+               alt="戴馨菲校园表达训练：讲台前的学生练习演讲" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta">表达训练 · 第 03 则</div>
+            <h3>从念稿到说人话</h3>
+            <p>
+              第一次在校园分享会上讲项目，她几乎逐字念稿。后来她把每页PPT只保留一个关键词，用口述方式重新讲述。
+              戴馨菲校园的每次分享都留了三十秒听众提问时间，观众的问题成了她修改讲稿最直接的依据。
+            </p>
+            <div class="card-foot">
+              <span class="tag-chip">公开表达</span>
+              <button class="like-btn" type="button" data-count="112" aria-pressed="false">♥ <span>112</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section interview" id="interview" aria-labelledby="interviewTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">人物专访</span>
+        <h2 id="interviewTitle">与戴馨菲校园的一次长聊</h2>
+        <p>谈校园生活、谈失败经验，也谈她认为比成绩更值得记录的东西。</p>
+      </div>
+      <div class="interview-grid">
+        <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?w=700&q=80"
+             alt="戴馨菲校园人物专访配图：站在教学楼走廊的女孩" width="700" height="933" loading="lazy">
+        <div>
+          <div class="qa">
+            <b>问：如果把戴馨菲校园压缩成三个词，你会选什么？</b>
+            <span>答：耐心、记录、补位。耐心是对重复练习的耐心，记录是为了不重复踩坑，补位是在团队缺人的时候先顶上去。</span>
+          </div>
+          <div class="qa">
+            <b>问：校园里最值得坚持的一件事是什么？</b>
+            <span>答：把每次活动的复盘写下来。多数人只记得结果，但真正能用的东西藏在过程里——哪一步卡住了，谁提了一个被忽略的意见，下次能不能提前准备。</span>
+          </div>
+          <div class="qa">
+            <b>问：你遇到过最沮丧的时刻？</b>
+            <span>答：有一次活动前一天场地被临时调整，海报、路线、签到表全部要改。我们六个人坐在走廊里吃了半小时的饭，然后分头重做。那次之后，我们养成了准备B方案的惯例。</span>
+          </div>
+          <div class="qa">
+            <b>问：对刚到新学校的同学有什么建议？</b>
+            <span>答：别急着证明自己，先观察两件事——这个社团的节奏是什么，谁在做最琐碎的工作。愿意做琐碎工作的人，往往是团队里最稳的一环。</span>
+          </div>
+          <div class="qa">
+            <b>问：你会怎么描述“戴馨菲校园”这个记录计划？</b>
+            <span>答：它是一个公开的成长台账。写下来的东西不一定漂亮，但它让我每次翻看都能想起当时为什么这么决定。</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="timeline" aria-labelledby="timelineTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">校园足迹</span>
+        <h2 id="timelineTitle">戴馨菲校园的时间线：从旁观者到组织者</h2>
+        <p>一条按学期整理的线索，记录她角色变化的几个关键节点。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <h3>入学第一学期 · 安静的观察者</h3>
+          <p>旁听社团招新，记录各社团的宣讲方式，尝试投稿一篇校园小新闻，第一次被编辑退稿，理由是“细节不足”。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第二学期 · 稿件与采访练习</h3>
+          <p>接下校园广播的采访任务，用两周时间约到三位学长学姐，学会提前准备问题清单与录音整理。</p>
+        </div>
+        <div class="tl-item">
+          <h3>一年级下学期 · 成为社团联络人</h3>
+          <p>负责校媒社团与学生会的信息对接，建立共享文档，让活动排期第一次出现在同一个表格里。</p>
+        </div>
+        <div class="tl-item">
+          <h3>二年级 · 策划“晨读十分钟”活动</h3>
+          <p>联合图书馆组织晨间共读，参与人数从十几人扩展到七十余人，活动形式由朗读升级为轮流分享。</p>
+        </div>
+        <div class="tl-item">
+          <h3>二年级下学期 · 校园影像记录</h3>
+          <p>开始用手机记录校园日常，整理成影像合集，投稿至校刊视觉版块，获得年度优秀校园作品提名。</p>
+        </div>
+        <div class="tl-item">
+          <h3>最近一次更新 · 开放复盘笔记</h3>
+          <p>把三年来的活动复盘整理成公开笔记，供新成员查阅，成为社团交接时使用最多的资料。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gallery" aria-labelledby="galleryTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">青春影像</span>
+        <h2 id="galleryTitle">戴馨菲校园的影像切片</h2>
+        <p>用画面记住那些来不及写进文字里的瞬间。</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&q=80"
+               alt="戴馨菲校园影像：图书馆里翻书的学生" width="600" height="600" loading="lazy">
+          <figcaption>图书馆第三排的午后</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&q=80"
+               alt="戴馨菲校园影像：教室窗边的课桌与阳光" width="600" height="600" loading="lazy">
+          <figcaption>早读前的十分钟</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600&q=80"
+               alt="戴馨菲校园影像：黑板上写着活动排期" width="600" height="600" loading="lazy">
+          <figcaption>排期表写到黑板角落</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=600&q=80"
+               alt="戴馨菲校园影像：操场跑道上的傍晚身影" width="600" height="600" loading="lazy">
+          <figcaption>操场跑道绕到第三圈</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?w=600&q=80"
+               alt="戴馨菲校园影像：社团排练室里的讨论场景" width="600" height="600" loading="lazy">
+          <figcaption>排练室里的方案争论</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=600&q=80"
+               alt="戴馨菲校园影像：教学楼走廊的窗外树影" width="600" height="600" loading="lazy">
+          <figcaption>走廊尽头的树影</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600&q=80"
+               alt="戴馨菲校园影像：摊开的本子与笔" width="600" height="600" loading="lazy">
+          <figcaption>复盘本翻到最新一页</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=600&q=80"
+               alt="戴馨菲校园影像：课堂上举手发言的学生" width="600" height="600" loading="lazy">
+          <figcaption>第一次举手没有犹豫</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="notes" aria-labelledby="notesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">校园笔记</span>
+        <h2 id="notesTitle">可检索的戴馨菲校园笔记</h2>
+        <p>按主题或关键词筛选，看看最近在记录什么。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input class="search-input" id="noteSearch" type="search" placeholder="搜索笔记内容，例如：社团、复盘、晨读" aria-label="搜索校园笔记">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="社团" type="button">社团</button>
+        <button class="chip" data-filter="复盘" type="button">复盘</button>
+        <button class="chip" data-filter="晨读" type="button">晨读</button>
+        <button class="chip" data-filter="表达" type="button">表达</button>
+      </div>
+
+      <div class="notes-grid" id="notesGrid">
+        <article class="note" data-cat="社团">
+          <div class="note-head">
+            <span>社团</span>
+            <small>2026-11-18</small>
+          </div>
+          <h3>活动排期表的三个字段</h3>
+          <p>
+            戴馨菲校园的排期表最终只留下三列：负责人、截止时间、卡点说明。字段越少，填写的人越愿意认真填；
+            卡点说明这一列，是后来加上的，恰好解决了一半的延期问题。
+          </p>
+          <div class="note-actions">
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-id="n1">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="note" data-cat="复盘">
+          <div class="note-head">
+            <span>复盘</span>
+            <small>2026-11-09</small>
+          </div>
+          <h3>复盘会不该开成表扬会</h3>
+          <p>
+            把复盘拆成两部分：先说事实，再说判断。事实部分只描述发生了什么，不评价；判断部分才讨论哪里可以改。
+            戴馨菲校园的第一次复盘会就是因为跳过事实，直接进入评价，结果争论了四十分钟没有结论。
+          </p>
+          <div class="note-actions">
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-id="n2">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="note" data-cat="晨读">
+          <div class="note-head">
+            <span>晨读</span>
+            <small>2026-10-27</small>
+          </div>
+          <h3>晨读十分钟为什么能持续</h3>
+          <p>
+            关键不在内容，而在结束时间固定。戴馨菲校园的晨读活动从开始就明确了“十分钟后一定结束”，
+            这个承诺让参与者的心理负担变轻，反而坚持了一个学期。
+          </p>
+          <div class="note-actions">
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-id="n3">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="note" data-cat="表达">
+          <div class="note-head">
+            <span>表达</span>
+            <small>2026-10-15</small>
+          </div>
+          <h3>上台前只看关键词</h3>
+          <p>
+            把讲稿改成关键词卡片，是戴馨菲校园表达训练中见效最快的一招。念稿时注意力在字上，讲关键词时注意力在听众身上，
+            三十秒的提问环节因此总能问出真问题。
+          </p>
+          <div class="note-actions">
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-id="n4">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="note" data-cat="社团">
+          <div class="note-head">
+            <span>社团</span>
+            <small>2026-09-30</small>
+          </div>
+          <h3>交接文档要写给“完全没参与的人”</h3>
+          <p>
+            戴馨菲校园在社团交接时吃过大亏：文档里全是内部简称。后来要求每份交接文档必须假设读者是新人，
+            所有简称必须展开，所有链接必须自检，交接时间因此缩短了一半。
+          </p>
+          <div class="note-actions">
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-id="n5">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="note" data-cat="复盘">
+          <div class="note-head">
+            <span>复盘</span>
+            <small>2026-09-12</small>
+          </div>
+          <h3>给失败留一页专门的记录</h3>
+          <p>
+            戴馨菲校园的复盘本最后固定有一页“失败清单”，只写一句话：什么情况下最容易出错。学期结束时翻看，
+            这几句话比任何总结都更接近真实。
+          </p>
+          <div class="note-actions">
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-id="n6">⧉ 复制链接</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的笔记，换个关键词试试，例如“社团”“复盘”“晨读”“表达”。</p>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问答</span>
+        <h2 id="faqTitle">关于戴馨菲校园的常见问题</h2>
+        <p>整理想参与或正在关注的读者最常问到的几个问题。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">戴馨菲校园是什么性质的内容？<span></span></button>
+          <div class="faq-a"><p>它是一份关于校园成长与人物故事的公开记录，内容包含成长故事、人物专访、校园足迹、影像与笔记，侧重可复盘的细节，而不是结果展示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">更新频率大概是多少？<span></span></button>
+          <div class="faq-a"><p>通常在每月中旬与月底各更新一次，遇到校园活动集中的时段会增加短篇记录。内容以学期为周期整理，方便查阅。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参与或投稿？<span></span></button>
+          <div class="faq-a"><p>页面底部提供了投稿入口，可以提交校园故事线索、活动观察或影像素材。投稿前请确认素材来源清晰，涉及他人的时间与活动请提前取得同意。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">笔记可以引用吗？<span></span></button>
+          <div class="faq-a"><p>可以。引用时保留出处与链接即可。若是整段转载，建议先通过投稿入口留下联系方式，便于确认引用范围与版式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些故事写得很“琐碎”？<span></span></button>
+          <div class="faq-a"><p>因为成长的判断依据往往藏在琐碎处：一次迟到、一句被忽略的提问、一份没写清卡点的表格。记录这些细节，是为了下次能做得更稳妥。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="ctaTitle">把你的校园故事也写下来</h2>
+        <p>戴馨菲校园持续收集真实的校园观察与人物线索，欢迎投稿、推荐或补充细节。</p>
+        <div class="hero-actions" style="justify-content:center;">
+          <button class="btn btn-primary" id="openModal" type="button">参与投稿</button>
+          <a class="btn btn-ghost" href="#notes">先看看笔记</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>戴馨菲校园</h3>
+        <p style="font-size:.92rem;">记录戴馨菲校园成长记与校园人物故事，关注可复盘的细节、真实的坚持与温和的表达。</p>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#story">成长故事</a></li>
+          <li><a href="#interview">人物专访</a></li>
+          <li><a href="#timeline">校园足迹</a></li>
+          <li><a href="#gallery">青春影像</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>互动</h3>
+        <ul>
+          <li><a href="#notes">校园笔记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#notes" id="footerCopy">复制本页链接</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与投稿</h3>
+        <ul>
+          <li><a href="#" id="footerModal">投稿入口</a></li>
+          <li><a href="#" id="footerReport">问题反馈</a></li>
+          <li>更新周期：每月两次</li>
+          <li>内容语言：简体中文</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 戴馨菲校园 · 保留所有权利</span>
+      <span>最近更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>欢迎提交戴馨菲校园相关的故事线索、活动观察或影像素材。请尽量写清时间、地点与细节，方便整理与核实。</p>
+    <p style="font-size:.88rem;">提交方式：在下方留下你的内容要点，我们会按顺序整理回复。</p>
+    <label for="modalInput" style="font-size:.88rem;color:var(--ink-soft);display:block;margin-bottom:.35rem;">内容要点（选填）</label>
+    <textarea id="modalInput" rows="3" style="width:100%;border:1px solid var(--line);border-radius:12px;padding:.7rem;font-family:inherit;font-size:.92rem;" placeholder="例如：某次社团活动的复盘细节或一位值得记录的校园人物"></textarea>
+    <div class="modal-actions">
+      <button class="mini-btn" type="button" id="modalCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="modalSubmit" style="padding:.55rem 1.2rem;">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ siteNav.classList.remove('open'); navToggle.setAttribute('aria-expanded','false'); }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.remove('active'); });
+          var idx = sections.indexOf(entry.target);
+          if(idx > -1) navLinks[idx].classList.add('active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var span = btn.querySelector('span');
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      if(liked){ count += 1; } else { count -= 1; }
+      btn.setAttribute('data-count', count);
+      span.textContent = count;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 笔记搜索 + 标签筛选 */
+  var noteSearch = document.getElementById('noteSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var notes = Array.prototype.slice.call(document.querySelectorAll('.note'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = noteSearch.value.trim();
+    var visible = 0;
+    notes.forEach(function(note){
+      var cat = note.getAttribute('data-cat');
+      var text = note.textContent;
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okQ = (!q) || (text.indexOf(q) > -1);
+      var show = okCat && okQ;
+      note.style.display = show ? '' : 'none';
+      if(show) visible += 1;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  noteSearch.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到你的笔记列表' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); document.body.removeChild(ta);
+        showToast('链接已复制');
+      }catch(err){ showToast('复制失败，请手动复制地址栏'); }
+    }
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', copyLink);
+  });
+  var footerCopy = document.getElementById('footerCopy');
+  if(footerCopy){
+    footerCopy.addEventListener('click', function(e){ e.preventDefault(); copyLink(); });
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var overlay = document.getElementById('modalOverlay');
+  function openModal(){ overlay.classList.add('show'); document.getElementById('modalInput').focus(); }
+  function closeModal(){ overlay.classList.remove('show'); }
+  document.getElementById('openModal').addEventListener('click', openModal);
+  document.getElementById('footerModal').addEventListener('click', function(e){ e.preventDefault(); openModal(); });
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalSubmit').addEventListener('click', function(){
+    closeModal();
+    showToast('投稿要点已收到，感谢参与');
+    document.getElementById('modalInput').value = '';
+  });
+  overlay.addEventListener('click', function(e){ if(e.target === overlay) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 反馈入口 */
+  document.getElementById('footerReport').addEventListener('click', function(e){
+    e.preventDefault();
+    showToast('反馈通道已记录，我们会尽快核实');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
